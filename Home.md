@@ -1,10 +1,10 @@
-Nếu bạn đã tìm hiểu về Bitcoin và Ethereum thì ít nhiều cũng biết tới công nghệ **[Blockchain là gì](https://blogtienao.com/blockchain-la-gi/)**?, nền tảng đứng sau hai đồng tiền ảo này. Tuy nhiên vẫn còn nhiều người đánh đồng Bitcoin là Blockchian là một khi mới tìm hiểu Bitcoin là gì. Bạn nên xác định rõ ràng Bitcoin chỉ được sinh ra và phát triển nên nền tảng của Blockchain mà thôi.
+Nếu bạn đã tìm hiểu về Bitcoin và Ethereum thì ít nhiều cũng biết tới công nghệ **[Blockchain là gì](https://toiyeubitcoin.com/blockchain-la-gi/)**?, nền tảng đứng sau hai đồng tiền ảo này. Tuy nhiên vẫn còn nhiều người đánh đồng Bitcoin là Blockchian là một khi mới tìm hiểu Bitcoin là gì. Bạn nên xác định rõ ràng Bitcoin chỉ được sinh ra và phát triển nên nền tảng của Blockchain mà thôi.
 
 ![Blockchain là gì?](https://blogtienao.com/wp-content/uploads/2017/03/blockchain-la-gi.jpg)
 
 Blockchain ra đời, đánh dấu một cuộc cách mạng trong thế giới internet, hầu hết các công lớn trong ngành công nghệ như Microsoft, IBM,..đều muốn sở hữu bằng được Công nghệ này. Với nhiều người khi sử dụng Bitcoin thì họ không quan tâm đến Blockchain là gì vì đơn giản nó không tác động gì đến tiền trong túi của họ cả, như kiểu máy rút tiền ATM thì chỉ cần máy nhả tiền cho họ là được. Nhưng nếu bạn tìm hiểu về Blockchain thì sẽ thấy nó khá hay, cùng mình xem định nghĩa blockchain là gì nhé.
 
-Xem thêm định nghĩa [Đồng bitcoin](https://blogtienao.com/bitcoin-la-gi/) là gì?
+Xem thêm định nghĩa [Đồng bitcoin](https://toiyeubitcoin.com/bitcoin-la-gi/) là gì?
 
 **Blockchain là gì?**
 
@@ -18,4 +18,4 @@ Hay bạn có thể hinh dung _Blockchain_ như một file google docs và nó �
 
 Trên đây là **khái niệm Blockchain là gì** mà trong thời gian mình **đầu tư vào bitcoin** có tìm hiểu được. Những kiến thức về công nghệ Blockchain hay các thông tin xoay quanh các đồng tiền ảo Bitcoin, ethereum, monero, zcash, dashcoin,..rất trừu trượng nếu bạn không phải trong ngành thì rất khí để hiểu ngay được mà cần thời gian nghiên cứu dần dần.
 
-Nguồn: [https://blogtienao.com/](https://blogtienao.com/)
+Nguồn: [https://toiyeubitcoin.com/](https://toiyeubitcoin.com/)
